@@ -152,7 +152,11 @@ stats = {
     "idiotCupTrips": sum(1 for t in d["trips"] if t["idiotCup"]),
 }
 
-out = {**d, "countries": country_rows, "states": state_rows, "people": people, "timeline": timeline,
+# the header's "Updated" date is the day the site was last built
+import datetime  # noqa: E402
+d["meta"]["updated"] = datetime.date.today().isoformat()
+
+out = {**d,"countries": country_rows, "states": state_rows, "people": people, "timeline": timeline,
        "stats": stats, "notCounted": g["notCounted"]}
 target = ROOT / "docs" / "data.js"
 target.write_text("window.ST = " + json.dumps(out, ensure_ascii=False) + ";\n", encoding="utf-8")
