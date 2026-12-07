@@ -3394,7 +3394,6 @@
    "title": "Japan",
    "who": [
     "ivory",
-    "jaxon",
     "sloane"
    ],
    "note": "",
@@ -3571,6 +3570,39 @@
    "note": "",
    "us": true,
    "check": {}
+  },
+  {
+   "title": "South America",
+   "who": [
+    "jaxon"
+   ],
+   "note": "",
+   "check": {}
+  },
+  {
+   "title": "New Zealand + Fiji",
+   "who": [
+    "jaxon"
+   ],
+   "note": "",
+   "check": {
+    "countries": [
+     "New Zealand",
+     "Fiji"
+    ]
+   }
+  },
+  {
+   "title": "Seychelles",
+   "who": [
+    "jaxon"
+   ],
+   "note": "",
+   "check": {
+    "countries": [
+     "Seychelles"
+    ]
+   }
   }
  ]
 }
