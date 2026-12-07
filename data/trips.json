@@ -3523,7 +3523,6 @@
    "title": "Alaska",
    "who": [
     "ivory",
-    "jaxon",
     "sloane"
    ],
    "note": "",
@@ -3593,16 +3592,29 @@
   {
    "title": "Scotland",
    "who": [
-    "daryl",
-    "ivory"
+    "daryl"
    ],
    "note": "",
    "check": {}
   },
   {
+   "title": "Oregon",
+   "who": [
+    "jaxon"
+   ],
+   "note": "",
+   "us": true,
+   "check": {
+    "states": [
+     "OR"
+    ]
+   }
+  },
+  {
    "title": "Montana",
    "who": [
-    "daryl"
+    "daryl",
+    "jaxon"
    ],
    "note": "",
    "us": true,
@@ -3660,6 +3672,31 @@
    "check": {
     "countries": [
      "Seychelles"
+    ]
+   }
+  },
+  {
+   "title": "Cape Verde",
+   "who": [
+    "jaxon"
+   ],
+   "note": "",
+   "check": {
+    "countries": [
+     "Cape Verde"
+    ]
+   }
+  },
+  {
+   "title": "Illinois",
+   "who": [
+    "jaxon"
+   ],
+   "note": "",
+   "us": true,
+   "check": {
+    "states": [
+     "IL"
     ]
    }
   }
