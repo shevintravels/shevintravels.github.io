@@ -2269,6 +2269,35 @@
   },
   {
    "year": "2024",
+   "timing": "Mar",
+   "destination": "Washington, DC",
+   "who": {
+    "daryl": false,
+    "ivory": false,
+    "jaxon": true,
+    "sloane": false
+   },
+   "type": "School Trip",
+   "travelers": "Jaxon solo",
+   "others": "",
+   "confidence": "Exact",
+   "notes": "8th grade class trip",
+   "places": [
+    {
+     "name": "Washington DC",
+     "lat": 38.91,
+     "lng": -77.04,
+     "country": "United States",
+     "state": "DC"
+    }
+   ],
+   "yearSort": 2024,
+   "approxYear": false,
+   "idiotCup": false,
+   "id": 95
+  },
+  {
+   "year": "2024",
    "timing": "Spring Break",
    "destination": "Paris + London",
    "who": {
@@ -2822,6 +2851,35 @@
   },
   {
    "year": "2026",
+   "timing": "Mar",
+   "destination": "Washington, DC",
+   "who": {
+    "daryl": false,
+    "ivory": false,
+    "jaxon": false,
+    "sloane": true
+   },
+   "type": "School Trip",
+   "travelers": "Sloane solo",
+   "others": "",
+   "confidence": "Exact",
+   "notes": "8th grade class trip",
+   "places": [
+    {
+     "name": "Washington DC",
+     "lat": 38.91,
+     "lng": -77.04,
+     "country": "United States",
+     "state": "DC"
+    }
+   ],
+   "yearSort": 2026,
+   "approxYear": false,
+   "idiotCup": false,
+   "id": 96
+  },
+  {
+   "year": "2026",
    "timing": "Spring Break",
    "destination": "Costa Rica (Rio Celeste, Arenal, La Fortuna)",
    "who": {
@@ -3370,10 +3428,10 @@
    "who": {
     "daryl": false,
     "ivory": true,
-    "jaxon": true,
-    "sloane": true
+    "jaxon": false,
+    "sloane": false
    },
-   "note": "Ivory: multiple visits, ~2002 noted. Jaxon and Sloane: separate school trips.",
+   "note": "Ivory: multiple visits, ~2002 noted.",
    "source": "Workbook Tracker tab; kids added by Daryl Nov 2026; no trip on record"
   }
  ],
