@@ -2928,6 +2928,118 @@
   },
   {
    "year": "2026",
+   "timing": "Summer",
+   "destination": "Iceland + Western Europe (28 days)",
+   "who": {
+    "daryl": false,
+    "ivory": false,
+    "jaxon": true,
+    "sloane": false
+   },
+   "type": "Teen Tour",
+   "travelers": "Jaxon solo",
+   "others": "",
+   "confidence": "Exact",
+   "notes": "Reykjavik, Paris, Zermatt, Venice, Rome, Vatican City, Sorrento, Capri, Pompeii, Florence, Pisa, Monte Carlo, Barcelona, Costa Brava, Madrid",
+   "places": [
+    {
+     "name": "Reykjavik",
+     "lat": 64.15,
+     "lng": -21.94,
+     "country": "Iceland"
+    },
+    {
+     "name": "Paris",
+     "lat": 48.86,
+     "lng": 2.35,
+     "country": "France"
+    },
+    {
+     "name": "Zermatt",
+     "lat": 46.02,
+     "lng": 7.75,
+     "country": "Switzerland"
+    },
+    {
+     "name": "Venice",
+     "lat": 45.44,
+     "lng": 12.33,
+     "country": "Italy"
+    },
+    {
+     "name": "Rome",
+     "lat": 41.9,
+     "lng": 12.5,
+     "country": "Italy"
+    },
+    {
+     "name": "Vatican City",
+     "lat": 41.9,
+     "lng": 12.45,
+     "country": "Vatican City"
+    },
+    {
+     "name": "Sorrento",
+     "lat": 40.63,
+     "lng": 14.38,
+     "country": "Italy"
+    },
+    {
+     "name": "Capri",
+     "lat": 40.55,
+     "lng": 14.24,
+     "country": "Italy"
+    },
+    {
+     "name": "Pompeii",
+     "lat": 40.75,
+     "lng": 14.49,
+     "country": "Italy"
+    },
+    {
+     "name": "Florence",
+     "lat": 43.77,
+     "lng": 11.26,
+     "country": "Italy"
+    },
+    {
+     "name": "Pisa",
+     "lat": 43.72,
+     "lng": 10.4,
+     "country": "Italy"
+    },
+    {
+     "name": "Monte Carlo",
+     "lat": 43.74,
+     "lng": 7.43,
+     "country": "Monaco"
+    },
+    {
+     "name": "Barcelona",
+     "lat": 41.39,
+     "lng": 2.17,
+     "country": "Spain"
+    },
+    {
+     "name": "Costa Brava",
+     "lat": 41.82,
+     "lng": 3.07,
+     "country": "Spain"
+    },
+    {
+     "name": "Madrid",
+     "lat": 40.42,
+     "lng": -3.7,
+     "country": "Spain"
+    }
+   ],
+   "yearSort": 2026,
+   "approxYear": false,
+   "idiotCup": false,
+   "id": 94
+  },
+  {
+   "year": "2026",
    "timing": "Oct",
    "destination": "Lake Tahoe, CA",
    "who": {
